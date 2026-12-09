@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://erestie.com"><img src="assets/banner-dark.svg" alt="Erestie - 매일 쓰는 작은 불편을 고치는 도구를 만듭니다" width="100%"></a>
+<a href="https://erestie.com"><img src="assets/erestie-banner.svg" alt="Erestie - 매일 쓰는 작은 불편을 고치는 도구를 만듭니다" width="100%"></a>
 
 <br>
 
